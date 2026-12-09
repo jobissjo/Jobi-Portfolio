@@ -263,13 +263,6 @@ export class HelperService {
       category: SkillCategory.Framework
     },
     {
-      name: 'Litestar',
-      imageUrl: 'https://res.cloudinary.com/donmu4dj1/image/upload/v1767546295/litestar_qcjm4i.png',
-      mobileImageUrl: 'https://res.cloudinary.com/donmu4dj1/image/upload/v1767510809/litestar_nlkill.png',
-      level: 30,
-      category: SkillCategory.Framework
-    },
-    {
       name: 'React',
       imageUrl: 'https://res.cloudinary.com/donmu4dj1/image/upload/v1767510810/react_mrbkkq.png',
       mobileImageUrl: 'https://res.cloudinary.com/donmu4dj1/image/upload/v1767510810/react_mrbkkq.png',
@@ -301,24 +294,23 @@ export class HelperService {
       position: 'Python Developer',
       companyName: 'Senscript Technologies',
       startedDate: new Date('2024-05-13'),
-      endedDate: new Date(),
+      endedDate: new Date('2026-11-20'),
       workAchievements: [
         "Worked on the backend of an e-commerce project using Django and DRF.",
         "Collaborated with Angular and React developers."
       ]
     },
     {
-      position: 'Founder & Systems Engineer',
-      companyName: 'JoTech',
-      companyUrl: 'https://www.jotech.in/',
-      startedDate: new Date('2024-06-01'),
+      position: "Software Engineer",
+      companyName: "Innovature",
+      startedDate: new Date("2026-11-25"),
       endedDate: new Date(),
       workAchievements: [
-        "Founded and engineered the JoTech independent software ecosystem (https://www.jotech.in).",
-        "Built production web applications and tools including Weekly Planner, PocketFlow, and JoTech Blog.",
-        "Architected scalable backend microservices, autonomous AI workflows, and cloud infrastructure."
+        "Building APIs, designing software, and integrating with the frontend."
       ]
-    }
+
+    },
+  
 
   ]
 
@@ -331,7 +323,7 @@ export class HelperService {
     },
     {
       name: 'mail',
-      link: 'mailto:jobisjobi1234@gmail.com',
+      link: 'mailto:jobiss2002@gmail.com',
       iconStyle: 'fa-solid fa-envelope',
       title: "Mail to Jobi"
     },
