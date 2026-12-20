@@ -432,7 +432,7 @@ export class HelperService {
       ]
     },
     {
-      name: "NoteFocus",
+      name: "Folio",
       is_highlight: true,
       description: "A premium, minimalist hierarchical note-taking application designed for a 'Flow State', balancing beautiful aesthetics with bank-grade security and granular PIN protection.",
       features: [
@@ -445,11 +445,11 @@ export class HelperService {
       endDate: "March 2026",
       projectUrls: [
         {
-          title: "NoteFocus App",
-          githubUrl: "",
+          title: "Folio",
+          githubUrl: "https://github.com/jobissjo/note-management",
           gitIconUrl: "fa-brands fa-github",
           demoIcon: "fa-solid fa-arrow-up-right-from-square",
-          hostingUrl: "https://note-focus.vercel.app/",
+          hostingUrl: "https://folio.jotech.in",
         }
       ]
     },
